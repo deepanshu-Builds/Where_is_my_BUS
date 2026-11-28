@@ -32,6 +32,7 @@ const routeSchema = new mongoose.Schema(
             type: Number,
             min: 0,
         },
+        
 
         estimatedDuration: {
             type: Number,
