@@ -31,6 +31,7 @@ const routeSchema = new mongoose.Schema(
         distance: {
             type: Number,
             min: 0,
+            
         },
         
 
